@@ -1,0 +1,21 @@
+{
+  "name": "hostinger-rag-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready RAG chatbot using Voyage AI, Pinecone and Anthropic Claude",
+  "type": "module",
+  "main": "server.js",
+  "engines": { "node": "22.x" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "mammoth": "^1.9.1",
+    "multer": "^2.0.2",
+    "pdf-parse": "^2.4.5"
+  }
+}
